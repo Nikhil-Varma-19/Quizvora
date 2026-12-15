@@ -10,6 +10,8 @@
 ![Redis](https://img.shields.io/badge/Redis-Cache-red)
 ![Docker](https://img.shields.io/badge/Docker-Containerized-blue)
 
+![Quizvora screenshot](front-end/public/screenshot.png)
+
 ---
 
 ## 📖 Overview
