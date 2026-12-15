@@ -19,7 +19,7 @@ const pendingOffline = new Map<string, NodeJS.Timeout>();
 export const initializeSocket = async (server: HttpServer) => {
 	io = new Server(server, {
 		cors: {
-			origin: "*",
+			origin: process.env.FRONTEND_URL,
 			credentials: true,
 		},
 	});
