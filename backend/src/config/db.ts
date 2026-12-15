@@ -6,7 +6,6 @@ const sleep = (ms: number) =>
   new Promise((resolve) => setTimeout(resolve, ms));
 
 const connectWithRetry = async (retries = 5) => {
-	console.log(`MongoDB URI: ${MONGO_URI}`);
   for (let i = 1; i <= retries; i++) {
     try {
       await mongoose.connect(MONGO_URI);

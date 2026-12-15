@@ -11,8 +11,9 @@ fs.readdirSync(modelsDir)
     (file) =>
       file.indexOf('.') !== 0 &&
       file !== basename &&
-      file.slice(-3) === '.ts' &&
-      !file.includes('.test.ts'),
+      (file.endsWith('.ts') || file.endsWith('.js')) &&
+      !file.endsWith('.d.ts') &&
+      !file.includes('.test.'),
   )
   .forEach((file) => {
   const imported = require(path.join(modelsDir, file));
