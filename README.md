@@ -10,6 +10,8 @@
 ![Redis](https://img.shields.io/badge/Redis-Cache-red)
 ![Docker](https://img.shields.io/badge/Docker-Containerized-blue)
 
+🌐 **Live demo:** [https://quizvora.vercel.app/](https://quizvora.vercel.app/)
+
 ![Quizvora screenshot](front-end/public/screenshot.png)
 
 ---
